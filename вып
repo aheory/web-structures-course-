@@ -1,0 +1,32 @@
+# Создаем venv (папка venv появится в проекте)
+python -m venv venv
+
+# Активируем его (ВАЖНО! Делать каждый раз при открытии терминала)
+venv\Scripts\activate
+
+#Установка Django
+pip install django
+#Проверим, что всё встало:
+django-admin --version
+# Должно показать 5.x.x
+
+#Запускаем сервер разработки.
+python manage.py runserver
+
+
+#Временное изменение политики выполнения (рекомендуется)
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+
+
+
+admin
+123
+
+pip install Pillow
+pip install python-dotenv whitenoise
+
+
+
+
+
+
